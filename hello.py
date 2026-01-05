@@ -1,0 +1,6 @@
+print("Developed by Guido Van Rossum ")
+print(15+78)
+print(48)
+print("name = Anant Soam")
+print("age = 23")
+print("price = 22.55")
